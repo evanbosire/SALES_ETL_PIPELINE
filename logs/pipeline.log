@@ -1,0 +1,38 @@
+2026-03-20 20:43:27,996 - ERROR - Pipeline failed: Cannot save file into a non-existent directory: 'data\processed'
+2026-03-20 20:50:29,145 - INFO - Pipeline executed successfully
+2026-03-20 20:56:47,185 - INFO - Pipeline executed successfully
+2026-03-20 20:57:34,838 - INFO - Pipeline executed successfully
+2026-03-20 20:59:50,415 - INFO - Pipeline executed successfully
+2026-03-20 21:01:16,376 - INFO - Pipeline executed successfully
+2026-03-20 21:02:57,280 - INFO - Pipeline executed successfully
+2026-03-20 21:12:58,801 - INFO - ===== DATA QUALITY CHECK START =====
+2026-03-20 21:12:58,802 - INFO - Total rows: 1003, Total columns: 9
+2026-03-20 21:12:58,805 - INFO - Column 'id' has no missing values
+2026-03-20 21:12:58,805 - INFO - Column 'name' has no missing values
+2026-03-20 21:12:58,805 - INFO - Column 'product' has no missing values
+2026-03-20 21:12:58,806 - INFO - Column 'amount' has no missing values
+2026-03-20 21:12:58,806 - INFO - Column 'quantity' has no missing values
+2026-03-20 21:12:58,806 - INFO - Column 'city' has no missing values
+2026-03-20 21:12:58,806 - INFO - Column 'date' has no missing values
+2026-03-20 21:12:58,806 - INFO - Column 'total_price' has no missing values
+2026-03-20 21:12:58,806 - INFO - Column 'processed_at' has no missing values
+2026-03-20 21:12:58,809 - INFO - No duplicate rows found
+2026-03-20 21:12:58,928 - INFO - Stats for 'id': min=1.0, max=1003.0, mean=502.00
+2026-03-20 21:12:58,932 - INFO - Stats for 'amount': min=50.43, max=1996.52, mean=1076.83
+2026-03-20 21:12:58,934 - INFO - Stats for 'quantity': min=1.0, max=5.0, mean=2.95
+2026-03-20 21:12:58,938 - INFO - Stats for 'total_price': min=52.83, max=9980.4, mean=3166.35
+2026-03-20 21:12:58,944 - INFO - Column 'name' has 11 unique values: <StringArray>
+[   'John',   'David', 'Unknown',   'Alice',     'Eve',   'Peter',   'Brian',
+    'Mary',    'Jane',    'June',  'Cassey']
+Length: 11, dtype: str
+2026-03-20 21:12:58,945 - INFO - Column 'product' has 6 unique values: <StringArray>
+['Laptop', 'Mouse', 'Monitor', 'Keyboard', 'Phone', 'Tablet']
+Length: 6, dtype: str
+2026-03-20 21:12:58,946 - INFO - Column 'city' has 7 unique values: <StringArray>
+['Mombasa', 'Nakuru', 'Nairobi', 'Kisumu', 'Eldoret', 'Kisii', 'Meru']
+Length: 7, dtype: str
+2026-03-20 21:12:58,949 - INFO - Column 'date' has no NaT values
+2026-03-20 21:12:58,950 - INFO - Column 'processed_at' has no NaT values
+2026-03-20 21:12:58,950 - INFO - ===== DATA QUALITY CHECK END =====
+
+2026-03-20 21:12:58,983 - INFO - Pipeline executed successfully
