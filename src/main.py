@@ -17,7 +17,7 @@ try:
 
     check_data_quality(cleaned_df) 
     
-    load_data(cleaned_df, output_path)
+    load_data(cleaned_df)
 
     logging.info("Pipeline executed successfully")
 

@@ -36,3 +36,158 @@ Length: 7, dtype: str
 2026-03-20 21:12:58,950 - INFO - ===== DATA QUALITY CHECK END =====
 
 2026-03-20 21:12:58,983 - INFO - Pipeline executed successfully
+2026-03-21 19:33:55,527 - INFO - =====* DATA QUALITY CHECK START *=====
+2026-03-21 19:33:55,528 - INFO - Total rows: 1003, Total columns: 9
+2026-03-21 19:33:55,531 - INFO - Column 'id' has no missing values
+2026-03-21 19:33:55,531 - INFO - Column 'name' has no missing values
+2026-03-21 19:33:55,531 - INFO - Column 'product' has no missing values
+2026-03-21 19:33:55,531 - INFO - Column 'amount' has no missing values
+2026-03-21 19:33:55,532 - INFO - Column 'quantity' has no missing values
+2026-03-21 19:33:55,532 - INFO - Column 'city' has no missing values
+2026-03-21 19:33:55,532 - INFO - Column 'date' has no missing values
+2026-03-21 19:33:55,532 - INFO - Column 'total_price' has no missing values
+2026-03-21 19:33:55,532 - INFO - Column 'processed_at' has no missing values
+2026-03-21 19:33:55,534 - INFO - No duplicate rows found
+2026-03-21 19:33:55,546 - INFO - Stats for 'id': min=1.0, max=1003.0, mean=502.00
+2026-03-21 19:33:55,549 - INFO - Stats for 'amount': min=50.43, max=1996.52, mean=1076.83
+2026-03-21 19:33:55,551 - INFO - Stats for 'quantity': min=1.0, max=5.0, mean=2.95
+2026-03-21 19:33:55,553 - INFO - Stats for 'total_price': min=52.83, max=9980.4, mean=3166.35
+2026-03-21 19:33:55,560 - INFO - Column 'name' has 11 unique values: <StringArray>
+[   'John',   'David', 'Unknown',   'Alice',     'Eve',   'Peter',   'Brian',
+    'Mary',    'Jane',    'June',  'Cassey']
+Length: 11, dtype: str
+2026-03-21 19:33:55,560 - INFO - Column 'product' has 6 unique values: <StringArray>
+['Laptop', 'Mouse', 'Monitor', 'Keyboard', 'Phone', 'Tablet']
+Length: 6, dtype: str
+2026-03-21 19:33:55,560 - INFO - Column 'city' has 7 unique values: <StringArray>
+['Mombasa', 'Nakuru', 'Nairobi', 'Kisumu', 'Eldoret', 'Kisii', 'Meru']
+Length: 7, dtype: str
+2026-03-21 19:33:55,561 - INFO - Column 'date' has no NaT values
+2026-03-21 19:33:55,561 - INFO - Column 'processed_at' has no NaT values
+2026-03-21 19:33:55,562 - INFO - =====* DATA QUALITY CHECK END *=====
+
+2026-03-21 19:33:56,263 - INFO - Pipeline executed successfully
+2026-03-21 19:35:30,820 - INFO - =====* DATA QUALITY CHECK START *=====
+2026-03-21 19:35:30,820 - INFO - Total rows: 1003, Total columns: 9
+2026-03-21 19:35:30,821 - INFO - Column 'id' has no missing values
+2026-03-21 19:35:30,821 - INFO - Column 'name' has no missing values
+2026-03-21 19:35:30,822 - INFO - Column 'product' has no missing values
+2026-03-21 19:35:30,822 - INFO - Column 'amount' has no missing values
+2026-03-21 19:35:30,822 - INFO - Column 'quantity' has no missing values
+2026-03-21 19:35:30,822 - INFO - Column 'city' has no missing values
+2026-03-21 19:35:30,822 - INFO - Column 'date' has no missing values
+2026-03-21 19:35:30,822 - INFO - Column 'total_price' has no missing values
+2026-03-21 19:35:30,822 - INFO - Column 'processed_at' has no missing values
+2026-03-21 19:35:30,824 - INFO - No duplicate rows found
+2026-03-21 19:35:30,827 - INFO - Stats for 'id': min=1.0, max=1003.0, mean=502.00
+2026-03-21 19:35:30,829 - INFO - Stats for 'amount': min=50.43, max=1996.52, mean=1076.83
+2026-03-21 19:35:30,836 - INFO - Stats for 'quantity': min=1.0, max=5.0, mean=2.95
+2026-03-21 19:35:30,845 - INFO - Stats for 'total_price': min=52.83, max=9980.4, mean=3166.35
+2026-03-21 19:35:30,848 - INFO - Column 'name' has 11 unique values: <StringArray>
+[   'John',   'David', 'Unknown',   'Alice',     'Eve',   'Peter',   'Brian',
+    'Mary',    'Jane',    'June',  'Cassey']
+Length: 11, dtype: str
+2026-03-21 19:35:30,849 - INFO - Column 'product' has 6 unique values: <StringArray>
+['Laptop', 'Mouse', 'Monitor', 'Keyboard', 'Phone', 'Tablet']
+Length: 6, dtype: str
+2026-03-21 19:35:30,849 - INFO - Column 'city' has 7 unique values: <StringArray>
+['Mombasa', 'Nakuru', 'Nairobi', 'Kisumu', 'Eldoret', 'Kisii', 'Meru']
+Length: 7, dtype: str
+2026-03-21 19:35:30,850 - INFO - Column 'date' has no NaT values
+2026-03-21 19:35:30,850 - INFO - Column 'processed_at' has no NaT values
+2026-03-21 19:35:30,850 - INFO - =====* DATA QUALITY CHECK END *=====
+
+2026-03-21 19:35:31,133 - INFO - Pipeline executed successfully
+2026-03-21 19:36:54,211 - INFO - =====* DATA QUALITY CHECK START *=====
+2026-03-21 19:36:54,211 - INFO - Total rows: 1003, Total columns: 9
+2026-03-21 19:36:54,212 - INFO - Column 'id' has no missing values
+2026-03-21 19:36:54,213 - INFO - Column 'name' has no missing values
+2026-03-21 19:36:54,213 - INFO - Column 'product' has no missing values
+2026-03-21 19:36:54,213 - INFO - Column 'amount' has no missing values
+2026-03-21 19:36:54,213 - INFO - Column 'quantity' has no missing values
+2026-03-21 19:36:54,213 - INFO - Column 'city' has no missing values
+2026-03-21 19:36:54,213 - INFO - Column 'date' has no missing values
+2026-03-21 19:36:54,213 - INFO - Column 'total_price' has no missing values
+2026-03-21 19:36:54,213 - INFO - Column 'processed_at' has no missing values
+2026-03-21 19:36:54,219 - INFO - No duplicate rows found
+2026-03-21 19:36:54,225 - INFO - Stats for 'id': min=1.0, max=1003.0, mean=502.00
+2026-03-21 19:36:54,229 - INFO - Stats for 'amount': min=50.43, max=1996.52, mean=1076.83
+2026-03-21 19:36:54,233 - INFO - Stats for 'quantity': min=1.0, max=5.0, mean=2.95
+2026-03-21 19:36:54,237 - INFO - Stats for 'total_price': min=52.83, max=9980.4, mean=3166.35
+2026-03-21 19:36:54,239 - INFO - Column 'name' has 11 unique values: <StringArray>
+[   'John',   'David', 'Unknown',   'Alice',     'Eve',   'Peter',   'Brian',
+    'Mary',    'Jane',    'June',  'Cassey']
+Length: 11, dtype: str
+2026-03-21 19:36:54,239 - INFO - Column 'product' has 6 unique values: <StringArray>
+['Laptop', 'Mouse', 'Monitor', 'Keyboard', 'Phone', 'Tablet']
+Length: 6, dtype: str
+2026-03-21 19:36:54,239 - INFO - Column 'city' has 7 unique values: <StringArray>
+['Mombasa', 'Nakuru', 'Nairobi', 'Kisumu', 'Eldoret', 'Kisii', 'Meru']
+Length: 7, dtype: str
+2026-03-21 19:36:54,240 - INFO - Column 'date' has no NaT values
+2026-03-21 19:36:54,240 - INFO - Column 'processed_at' has no NaT values
+2026-03-21 19:36:54,240 - INFO - =====* DATA QUALITY CHECK END *=====
+
+2026-03-21 19:36:54,834 - INFO - Pipeline executed successfully
+2026-03-21 19:37:44,101 - INFO - =====* DATA QUALITY CHECK START *=====
+2026-03-21 19:37:44,101 - INFO - Total rows: 1003, Total columns: 9
+2026-03-21 19:37:44,104 - INFO - Column 'id' has no missing values
+2026-03-21 19:37:44,104 - INFO - Column 'name' has no missing values
+2026-03-21 19:37:44,104 - INFO - Column 'product' has no missing values
+2026-03-21 19:37:44,104 - INFO - Column 'amount' has no missing values
+2026-03-21 19:37:44,105 - INFO - Column 'quantity' has no missing values
+2026-03-21 19:37:44,105 - INFO - Column 'city' has no missing values
+2026-03-21 19:37:44,105 - INFO - Column 'date' has no missing values
+2026-03-21 19:37:44,105 - INFO - Column 'total_price' has no missing values
+2026-03-21 19:37:44,105 - INFO - Column 'processed_at' has no missing values
+2026-03-21 19:37:44,109 - INFO - No duplicate rows found
+2026-03-21 19:37:44,117 - INFO - Stats for 'id': min=1.0, max=1003.0, mean=502.00
+2026-03-21 19:37:44,128 - INFO - Stats for 'amount': min=50.43, max=1996.52, mean=1076.83
+2026-03-21 19:37:44,131 - INFO - Stats for 'quantity': min=1.0, max=5.0, mean=2.95
+2026-03-21 19:37:44,133 - INFO - Stats for 'total_price': min=52.83, max=9980.4, mean=3166.35
+2026-03-21 19:37:44,136 - INFO - Column 'name' has 11 unique values: <StringArray>
+[   'John',   'David', 'Unknown',   'Alice',     'Eve',   'Peter',   'Brian',
+    'Mary',    'Jane',    'June',  'Cassey']
+Length: 11, dtype: str
+2026-03-21 19:37:44,137 - INFO - Column 'product' has 6 unique values: <StringArray>
+['Laptop', 'Mouse', 'Monitor', 'Keyboard', 'Phone', 'Tablet']
+Length: 6, dtype: str
+2026-03-21 19:37:44,137 - INFO - Column 'city' has 7 unique values: <StringArray>
+['Mombasa', 'Nakuru', 'Nairobi', 'Kisumu', 'Eldoret', 'Kisii', 'Meru']
+Length: 7, dtype: str
+2026-03-21 19:37:44,138 - INFO - Column 'date' has no NaT values
+2026-03-21 19:37:44,138 - INFO - Column 'processed_at' has no NaT values
+2026-03-21 19:37:44,138 - INFO - =====* DATA QUALITY CHECK END *=====
+
+2026-03-21 19:37:44,572 - INFO - Pipeline executed successfully
+2026-03-21 19:56:16,385 - INFO - =====* DATA QUALITY CHECK START *=====
+2026-03-21 19:56:16,386 - INFO - Total rows: 1003, Total columns: 9
+2026-03-21 19:56:16,389 - INFO - Column 'id' has no missing values
+2026-03-21 19:56:16,390 - INFO - Column 'name' has no missing values
+2026-03-21 19:56:16,390 - INFO - Column 'product' has no missing values
+2026-03-21 19:56:16,390 - INFO - Column 'amount' has no missing values
+2026-03-21 19:56:16,390 - INFO - Column 'quantity' has no missing values
+2026-03-21 19:56:16,390 - INFO - Column 'city' has no missing values
+2026-03-21 19:56:16,390 - INFO - Column 'date' has no missing values
+2026-03-21 19:56:16,390 - INFO - Column 'total_price' has no missing values
+2026-03-21 19:56:16,390 - INFO - Column 'processed_at' has no missing values
+2026-03-21 19:56:16,393 - INFO - No duplicate rows found
+2026-03-21 19:56:16,404 - INFO - Stats for 'id': min=1.0, max=1003.0, mean=502.00
+2026-03-21 19:56:16,407 - INFO - Stats for 'amount': min=50.43, max=1996.52, mean=1076.83
+2026-03-21 19:56:16,410 - INFO - Stats for 'quantity': min=1.0, max=5.0, mean=2.95
+2026-03-21 19:56:16,412 - INFO - Stats for 'total_price': min=52.83, max=9980.4, mean=3166.35
+2026-03-21 19:56:16,416 - INFO - Column 'name' has 11 unique values: <StringArray>
+[   'John',   'David', 'Unknown',   'Alice',     'Eve',   'Peter',   'Brian',
+    'Mary',    'Jane',    'June',  'Cassey']
+Length: 11, dtype: str
+2026-03-21 19:56:16,416 - INFO - Column 'product' has 6 unique values: <StringArray>
+['Laptop', 'Mouse', 'Monitor', 'Keyboard', 'Phone', 'Tablet']
+Length: 6, dtype: str
+2026-03-21 19:56:16,417 - INFO - Column 'city' has 7 unique values: <StringArray>
+['Mombasa', 'Nakuru', 'Nairobi', 'Kisumu', 'Eldoret', 'Kisii', 'Meru']
+Length: 7, dtype: str
+2026-03-21 19:56:16,418 - INFO - Column 'date' has no NaT values
+2026-03-21 19:56:16,418 - INFO - Column 'processed_at' has no NaT values
+2026-03-21 19:56:16,418 - INFO - =====* DATA QUALITY CHECK END *=====
+
+2026-03-21 19:56:16,895 - INFO - Pipeline executed successfully

@@ -1,5 +1,7 @@
 # Sales ETL Pipeline
 
+## Version 1:
+
 > A production-style ETL pipeline built with Python and Pandas for processing, cleaning, and validating sales data.
 
 ---
@@ -195,10 +197,33 @@ python src/main.py
 
 ---
 
+## Version 2:
+
+- Integrated PostgreSQL as a data warehouse
+
+**Updates Made:**
+
+- Replaced CSV output with a PostgreSQL database load.
+- Used SQLAlchemy and psycopg2 to connect and write data to PostgreSQL.
+- Ensured data is inserted into a structured table (`sales_cleaned`).
+- Retained all ETL transformations and data quality checks.
+- Verified that the pipeline runs successfully and stores data in PostgreSQL.
+- Ready for next step: Incremental loading to avoid duplicate inserts.
+
+![ETL Architecture](docs/etl_architecture2.png)
+
+**How to Run Now:**
+
+1. Make sure PostgreSQL is installed and running locally or on a cloud instance.
+2. Update `engine` connection in your ETL code with your database credentials.
+3. Run the ETL pipeline:
+   ```bash
+   python src/main.py
+
 ## Author
 
-Brian Bosire Evans
-Aspiring Data Engineer
+* Brian Bosire Evans
+* Aspiring Data Engineer
 
 ---
 
